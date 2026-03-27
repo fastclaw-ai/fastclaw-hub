@@ -1,0 +1,19 @@
+# Build output
+bin/
+dist/
+tmp/
+
+# Dependencies
+node_modules/
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Secrets
+.env
+*.key
+*.pem
