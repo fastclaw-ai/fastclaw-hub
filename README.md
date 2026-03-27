@@ -7,7 +7,9 @@ Official plugins and skills for [FastClaw](https://github.com/fastclaw-ai/fastcl
 | Plugin | Type | Description |
 |--------|------|-------------|
 | [telegram](plugins/telegram/) | channel | Telegram bot messaging |
+| [echo](plugins/echo/) | tool | Example echo tool (Python) |
 | [openclaw-proxy](plugins/openclaw-proxy/) | bridge | Bridge OpenClaw tool plugins to FastClaw |
+| [openclaw-demo](plugins/openclaw-demo/) | tool | OpenClaw bridge demo |
 
 ## Skills
 
@@ -18,11 +20,14 @@ Official plugins and skills for [FastClaw](https://github.com/fastclaw-ai/fastcl
 ## Install
 
 ```bash
-# Install a plugin
-fastclaw plugin install telegram
+# Install a plugin from Hub
+fastclaw plugins install telegram
 
-# Install a skill
-fastclaw skill install coding-assistant
+# Install from GitHub
+fastclaw plugins install github.com/user/repo
+
+# Bridge an OpenClaw tool plugin
+fastclaw plugins install @ollama/openclaw-web-search
 ```
 
 ## Plugin Development
@@ -36,7 +41,7 @@ plugins/my-plugin/
 └── README.md
 ```
 
-Plugins communicate with FastClaw via JSON-RPC 2.0 over stdin/stdout. See the [echo example](https://github.com/fastclaw-ai/fastclaw/tree/dev/examples/plugins/echo) for a minimal implementation.
+Plugins communicate with FastClaw via JSON-RPC 2.0 over stdin/stdout. See the [echo](plugins/echo/) example for a minimal implementation.
 
 ## Contributing
 
