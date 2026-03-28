@@ -1,53 +1,40 @@
 # FastClaw Hub
 
-Official plugins and skills for [FastClaw](https://github.com/fastclaw-ai/fastclaw).
+Plugin and skill index for [FastClaw](https://github.com/fastclaw-ai/fastclaw).
 
-## Plugins
+## Official Plugins
+
+Built-in to the [fastclaw](https://github.com/fastclaw-ai/fastclaw/tree/dev/plugins) repo:
 
 | Plugin | Type | Description |
 |--------|------|-------------|
-| [telegram](plugins/telegram/) | channel | Telegram bot messaging |
-| [echo](plugins/echo/) | tool | Example echo tool (Python) |
-| [openclaw-proxy](plugins/openclaw-proxy/) | bridge | Bridge OpenClaw tool plugins to FastClaw |
-| [openclaw-demo](plugins/openclaw-demo/) | tool | OpenClaw bridge demo |
+| telegram | channel | Telegram bot messaging |
+| echo | tool | Example echo tool (Python) |
+| openclaw-proxy | bridge | Bridge OpenClaw tool plugins to FastClaw |
 
-## Skills
+## Community Plugins
 
-| Skill | Description |
-|-------|-------------|
-| *coming soon* | |
+| Plugin | Type | Author | Repo |
+|--------|------|--------|------|
+| mattermost | channel | @cornking2020 | [fastclaw-mattermost-plugin](https://github.com/cornking2020/fastclaw-mattermost-plugin) |
 
 ## Install
 
 ```bash
-# Install a plugin from Hub
+# Official plugins (bundled)
 fastclaw plugins install telegram
 
-# Install from GitHub
-fastclaw plugins install github.com/user/repo
+# Community plugins (from GitHub)
+fastclaw plugins install github.com/cornking2020/fastclaw-mattermost-plugin
 
-# Bridge an OpenClaw tool plugin
+# OpenClaw tool plugins (auto-bridged)
 fastclaw plugins install @ollama/openclaw-web-search
 ```
 
-## Plugin Development
+## Submit Your Plugin
 
-Each plugin is a standalone directory with:
-
-```
-plugins/my-plugin/
-├── plugin.json       # Manifest (id, type, command)
-├── main.go           # Implementation (any language)
-└── README.md
-```
-
-Plugins communicate with FastClaw via JSON-RPC 2.0 over stdin/stdout. See the [echo](plugins/echo/) example for a minimal implementation.
-
-## Contributing
-
-1. Fork this repo
-2. Add your plugin under `plugins/` or skill under `skills/`
-3. Submit a PR
+1. Create a repo with `plugin.json` + implementation
+2. Open a PR to add your plugin to the Community Plugins table above
 
 ## License
 
